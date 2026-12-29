@@ -212,6 +212,7 @@ export default function Film() {
           <h2 className="sr">{site.final.join(" ")}</h2>
           <p>{site.invitation}</p>
           <Liens />
+          <Credits />
         </section>
       </main>
 
@@ -278,6 +279,8 @@ function Index({ close, pick }: { close: () => void; pick: (i: number) => void }
   );
 }
 
+const Credits = () => <small className="credits"><span>{site.copyright}</span> <span>{site.credit}</span></small>;
+
 function Liens() {
   return (
     <ul className="liens">
@@ -299,7 +302,7 @@ function Flat() {
       </div>
       <img src={apropos.portrait} alt={`Portrait de ${site.nom}`} width={420} />
       <h2>{apropos.titre}</h2>{apropos.texte.map((t) => <p key={t}>{t}</p>)}
-      <h2>{site.invitation}</h2><Liens />
+      <h2>{site.invitation}</h2><Liens /><Credits />
     </main>
   );
 }

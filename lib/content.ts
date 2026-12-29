@@ -23,6 +23,10 @@ export const site = {
   nom: "Stency",
   metier: "Directeur Artistique",
   accroche: "Des images qui ont la bougeotte.",
+  /** Adresse publique, utilisée pour l'aperçu des liens partagés (image : app/opengraph-image.jpg). */
+  url: "https://stencyfrancylyengonga.com",
+  copyright: "© 2026 Stency Engonga",
+  credit: "Site réalisé par Nkoukou Ndzogo Cevérine-Elisée, décembre 2026",
   description:
     "Portfolio de Stency, directeur artistique : direction créative, campagnes 360°, identité visuelle et production audiovisuelle.",
   /** Le grand titre 3D de la fin. Une entrée par ligne. Majuscules, chiffres et ? ! . & - ' ° uniquement. */
