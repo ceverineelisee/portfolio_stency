@@ -8,7 +8,7 @@ import { apropos, projects, services, site } from "@/lib/content";
 import type { SpiralScene } from "@/lib/scene";
 import { T, focusAt, phaseAt, type Phase } from "@/lib/timeline";
 
-const CUES = ["Silence…", "Moteur…", "Ça tourne !"];
+const CUES = ["Silence…", "Créativité…", "Ça compose!"];
 const slugIndex = () => {
   const s = new URLSearchParams(location.search).get("projet");
   const i = projects.findIndex((p) => p.slug === s);
